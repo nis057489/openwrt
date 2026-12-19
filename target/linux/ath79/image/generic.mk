@@ -3130,7 +3130,8 @@ define Device/telco_t1
   DEVICE_VENDOR := Telco
   DEVICE_MODEL := T1
   DEVICE_PACKAGES := kmod-usb2 kmod-usb-net-qmi-wwan \
-	kmod-usb-serial-option uqmi -swconfig -uboot-envtools
+	kmod-usb-serial-option kmod-usb-serial-qualcomm uqmi \
+	-swconfig -uboot-envtools
   IMAGE_SIZE := 16192k
   SUPPORTED_DEVICES += telco_electronics,tel-t1
 endef
